@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date:01/12/2026
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -12,65 +12,45 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+PROCEDURE
+Experiment: Design and Model the Given 3D Object Using Autodesk Fusion 360
 
-   Select Sketch > Create Sketch.
+1. Open Autodesk Fusion 360 and create a new design. Set the units to millimetres (mm).
 
- ### STEP-2:  Select the Sketch Plane
+2. Select the XY Plane and create a new sketch. Draw a rectangle of 100 mm × 50 mm using the Rectangle tool.
 
-   Select the Front (XZ) Plane
+3. Finish the sketch and use the Extrude (E) command to give the base block a height of 50 mm.
+<img width="740" height="212" alt="Screenshot 2026-12-01 091739" src="https://github.com/user-attachments/assets/865af080-1bdd-4422-af6e-ce1db16694fc" />
 
-### STEP-3: Create a Rectangle 
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+4. Select the front vertical face of the base block and create a new sketch. Draw a circle of 50 mm diameter at the required position using the Circle tool.
+<img width="1172" height="556" alt="ciecle" src="https://github.com/user-attachments/assets/e77bed9f-c1bb-4303-b5be-0b5ab8540662" />
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+5. Finish the sketch and use the Extrude command to extend the circular profile outward, forming the cylindrical projection according to the given drawing.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+6. Select the top face of the base block and create a new sketch. Draw the required rectangular profile for the raised upper portion.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+7. Use the Extrude command to create the raised portion. Apply the required sloping edges using the appropriate sketch profile with 45° inclined sides.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+8. On the top surface, create another sketch and draw a circle of 20 mm diameter at the specified position. Extrude it upward to form the circular boss.
 
+9. Create a small square sketch on the opposite top portion of the block and extrude it upward to form the small square projection.
+<img width="697" height="587" alt="Screenshot 2026-12-01 091122" src="https://github.com/user-attachments/assets/21358fbf-2416-4d86-bd27-657a9f2e310f" />
+
+
+10. Check the dimensions and positions of all the features according to the given isometric drawing.
+<img width="727" height="762" alt="sketch dimension" src="https://github.com/user-attachments/assets/27cd38be-be2a-4738-be09-d1d9eb45d042" />
+
+11. Apply the required appearance and use the Orbit tool to inspect the model from different angles.
+
+12. Save the completed 3D model with a suitable file name.
+
+    
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="990" height="702" alt="Screenshot 2026-12-06 024116" src="https://github.com/user-attachments/assets/3ad7aaa1-fdbb-4044-8509-32be8a7aa56d" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
